@@ -1,0 +1,2 @@
+import Header from '../components/Header'
+export default function Admin(){ return (<div><Header /><main className="max-w-4xl mx-auto p-6"><h1 className="text-2xl font-bold">Admin</h1><p className="mt-4">Admin panel (admin-only pages). Protect with Firebase Auth in production.</p></main></div>) }

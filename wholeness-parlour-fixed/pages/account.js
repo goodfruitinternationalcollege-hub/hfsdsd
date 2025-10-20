@@ -1,0 +1,2 @@
+import Header from '../components/Header'
+export default function Account(){ return (<div><Header /><main className="max-w-4xl mx-auto p-6"><h1 className="text-2xl font-bold">Account</h1><p className="mt-4">Account area (sign up & sign in supported). Integrate Firebase Auth to persist.</p></main></div>) }

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "p1",
+    "zone": "fiction",
+    "title": "The Wandering Psalm",
+    "short": "A poetic novel of hope",
+    "price": 1200,
+    "image": "/images/book1.svg",
+    "type": "ebook"
+  },
+  {
+    "id": "p2",
+    "zone": "fiction",
+    "title": "First Light",
+    "short": "Romance & redemption",
+    "price": 800,
+    "image": "/images/book2.svg",
+    "type": "ebook"
+  },
+  {
+    "id": "e1",
+    "zone": "epamphlet",
+    "title": "Faith & Purpose \u2014 Mini",
+    "short": "Quick guide to purpose",
+    "price": 0,
+    "image": "/images/ep1.svg",
+    "type": "epamphlet"
+  }
+]
